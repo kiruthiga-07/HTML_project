@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<style>
+
+body{
+font-family:garamond;
+font-size:20px;
+width:100%;
+background:linear-gradient(to right, #74ebd5, #acb6e5);
+display:flex;
+justify-content:center;
+align-items:center;
+height:300vh;
+margin:0;
+animation: fadeIn 1s ease-in-out;
+}
+
+.resume{
+width:40%;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0px 4px 15px rgba(0,0,0,0.3);
+transition:transform 0.1s ease;
+animation:fadeIn 1s ease-in-out;
+text-align:center;
+}
+
+.resume:hover {
+transform: scale(1.05);
+}
+
+.profile-img{
+width:150px;
+height:200px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+margin-bottom:10px;
+animation:fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(-20px)}
+to{opacity:1; transform:translateY(0);}
+}
+
+.resume:hover{
+transform:scale(1.03);}
+
+.section{
+margin-bottom:20px;
+padding:10px;
+border-radius:5px;
+transition:0.3s ease;
+position:relative;
+}
+
+.section:hover{
+background-color:#e0e0e0;
+transform:scale(1.02);
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+h2{
+color:#002366;
+text-transform:uppercase;
+text-shadow:2px 2px 4px rgba(0,35,102,0.6);
+position:relative;
+}
+
+h2::after{
+content:'';
+display:block;
+width:0;
+height:3px;
+background:#74ebd5;
+transition: width 0.5s ease-in-out;
+}
+
+.section:hover h2::after{
+width:100%;
+}
+
+p{
+color:#444;
+}
+
+.section::before{
+content:'';
+position:absolute;
+left:0;
+top:50%;
+width:5px;
+height:0;
+background:#74ebd5;
+transition:height 0.3s ease;
+}
+
+.section:hover::before{
+height:100%;
+top:0;
+}
+
+@keyframes slideIn{
+from{
+transform:translateX(-100%);
+opacity:0;
+}
+to{
+transform:translateX(0);
+opacity:1;
+}
+}
+
+.section{
+animation:slideIn 1s ease-in-out;
+}
+</style>
+<body>
+<div class="resume">
+<img src="kiruthiga.jpg" alt="profile picture" class="profile-img">
+
+<div class="section">
+<h2>Personal Information</h2>
+<p><strong>Name:</strong> Kiruthiga Raja</p>
+<p><strong>Address:</strong> Vellalar St, Chinnapanicheri, Pattur, Mangadu, Chennai- 600 122</p>
+<p><strong>Email:</strong> Kiruthigaraja07@gmail.com</p>
+<p><strong>Phone:</strong> 7397579307</p>
+</div>
+
+<div class="section">
+<h2>Career Objective</h2>
+<p>To secure a challenging role in the field of Computer Science and Artificial Intelligence, where I can apply my skills, gain hands-on experience, and contribute to innovative projects while continuously learning and growing.</p>
+</div>
+
+<div class="section">
+<h2>Education</h2>
+<p><strong>B.Sc. Computer Science with Artificial Intelligence</strong> - SDNB Vaishnav College for Women (Expected Graduation: 2027)</p>
+<p><strong>School:</strong> Dawn Matriculation Hr Sec School, Pattur, Mangadu, Chennai</p>
+</div>
+
+<div class="section">
+<h2>Skills</h2>
+<p>Python, HTML, CSS, AI & Machine Learning (Beginner), Web Development, Problem Solving, Communication</p>
+</div>
+
+ <div class="section">
+<h2>Certifications</h2>
+<p>Microsoft AI & Cloud, LinkedIn (300+), TCS iON, Great Learning, Simplilearn, EFSET, Cambridge English</p>
+</div>
+
+<div class="section">
+<h2>Projects</h2>
+<p><strong>Harvest Hub:</strong> A farm-to-table platform for Smart India Hackathon.</p>
+<p><strong>Music Album Showcase:</strong> A web-based music album using HTML and CSS.</p>
+</div>
+
+<div class="section">
+<h2>Experience & Activities</h2>
+<p>Attended Microsoft AI Tour, organized technical events, AI & Coding Club member.</p>
+</div>
+
+<div class="section">
+<h2>Languages</h2>
+<p>English, Tamil</p>
+</div>
+
+<div class="section">
+<h2>Hobbies & Interests</h2>
+<p>AI & tech trends, blockchain, sci-fi movies, coding competitions, cybersecurity.</p>
+</div>
+
+<div class="section">
+<h2>Declaration</h2>
+<p>I hereby declare that the above information is true and correct to the best of my knowledge.</p>
+<p><strong>Kiruthiga Raja</strong></p>
+</div>
+</div>
+</body>
+
+
+</html>

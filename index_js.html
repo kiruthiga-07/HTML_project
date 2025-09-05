@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<title>SmartCalc Hub</title>
+		<link href="https://fonts.googleapis.com/css2?family=Garamond:wght@400;700&display=swap" rel="stylesheet">
+	
+	<style>
+		body{
+			margin:0;
+			font-family:garamond;
+			background:linear-gradient(to right, #e0f7fa, #80deea);
+			text-align:center;
+			padding:20px;
+		}
+		
+		h1{
+			font-size:3em;
+			color:#004d40;
+		}
+		
+		p{
+			font-size:1.2em;
+			color:#00695c;
+			margin-bottom:40px;
+		}
+		
+		.card-container{
+			display:flex;
+			flex-wrap:wrap;
+			justify-content:center;
+			gap:20px;
+			padding:10px;
+		}
+		
+		.card{
+			background-color:#ffffff;
+			border-radius:15px;
+			box-shadow:0 4px 8px rgba(0,0,0,0.2);
+			width:250px;
+			padding:20px;
+			transition:transform 0.2s;
+			cursor:pointer;
+			text-decoration:none;
+			color:#004d40;
+		}
+		
+		.card:hover{
+			transform:scale(1.05);
+			background-color:#e0f2f1;
+		}
+		
+		.card h3{
+			margin:10px 0;
+		}
+		
+		.card-icon{
+			font-size:50px;
+		}
+		
+		footer{
+			margin-top:50px;
+			color:#00796b;
+		}
+	</style>
+	</head>
+	<body>
+		<h1>SmartCalc Hub</h1>
+		<p>Welcome to SmartCalc Hub – A collection of useful calculators for everyday needs.</p>
+	
+		<div class="card-container">
+			<a href="basic-calculator.html" class="card">
+				<div class="card-icon">🧮</div>
+				<h3>Basic calculator</h3>
+			</a>
+			
+			<a href="scientific.html" class="card">
+				<div class="card-icon">📐</div>
+				<h3>Scientific Calculator</h3>
+			</a>
+
+			<a href="bmi.html" class="card">
+				<div class="card-icon">⚖️</div>
+				<h3>BMI Calculator</h3>
+			</a>
+
+			<a href="tip-discount.html" class="card">
+				<div class="card-icon">💸</div>
+				<h3>Tip & Discount</h3>
+			</a>
+
+			<a href="age.html" class="card">
+				<div class="card-icon">🎂</div>
+				<h3>Age Calculator</h3>
+			</a>
+
+			<a href="about.html" class="card">
+				<div class="card-icon">ℹ️</div>
+				<h3>About</h3>
+			</a>
+		</div>
+		
+		<footer>
+			<p>Created by Kiruthiga | HTML, CSS & JavaScript Project</p>
+		</footer>
+	</body>
+</html>
